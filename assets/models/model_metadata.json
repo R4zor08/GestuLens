@@ -1,0 +1,76 @@
+{
+  "model_name": "GestuLens MobileNetV2",
+  "model_file": "asl_model.tflite",
+  "labels_file": "labels.txt",
+  "metrics_file": "model_metrics.json",
+  "input": {
+    "shape": [
+      1,
+      160,
+      160,
+      3
+    ],
+    "width": 160,
+    "height": 160,
+    "channels": 3,
+    "dtype": "float32",
+    "color_order": "RGB",
+    "pixel_value_range": [
+      0.0,
+      255.0
+    ],
+    "resize_method": "bilinear",
+    "normalization_on_flutter_side": "none",
+    "normalization_inside_model": "x / 127.5 - 1"
+  },
+  "output": {
+    "shape": [
+      1,
+      29
+    ],
+    "dtype": "float32",
+    "activation": "softmax",
+    "format": "class_probabilities",
+    "class_count": 29
+  },
+  "class_labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "confidence_threshold": 0.8,
+  "framework": "TensorFlow/Keras",
+  "architecture": "MobileNetV2",
+  "training_date_utc": "2026-11-18T20:57:14+00:00",
+  "special_labels": {
+    "space": "space",
+    "delete": "del",
+    "nothing": "nothing"
+  }
+}

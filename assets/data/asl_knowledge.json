@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "disclaimer": "Offline educational content for fingerspelling practice. This is not a full ASL grammar interpreter.",
+  "tips": [
+    "Hold your hand steady in the framing guide with the palm facing the camera.",
+    "Use even lighting and avoid cluttered backgrounds.",
+    "Keep only one hand in frame for alphabet recognition.",
+    "Letters J and Z require motion; static CNN frames may misclassify them.",
+    "Confirm SPACE and DELETE intentionally — do not spam from every camera frame.",
+    "Prefer the manual Add Letter control until auto-insert cooldown feels reliable."
+  ],
+  "letters": [
+    {
+      "letter": "A",
+      "description": "Closed fist with the thumb resting along the side of the index finger.",
+      "practice_tip": "Make a fist and keep the thumb straight against the side — not tucked across the fingers.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "B",
+      "description": "Flat hand with fingers together pointing up and the thumb folded across the palm.",
+      "practice_tip": "Keep all four fingers straight and together; tuck the thumb firmly against the palm.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "C",
+      "description": "Hand curved into a C shape as if holding a small cup.",
+      "practice_tip": "Curve fingers and thumb so the silhouette clearly reads as the letter C from the camera.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "D",
+      "description": "Index finger pointing up; the remaining fingers touch the thumb to form a circle.",
+      "practice_tip": "Keep the index finger tall and the circle formed by thumb and other fingers tight.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "E",
+      "description": "Fingertips bent down toward the thumb, forming a compact curved fist.",
+      "practice_tip": "Curl fingertips evenly so they meet near the thumb without looking like an A or S.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "F",
+      "description": "Thumb and index finger form a circle; the other three fingers point upward.",
+      "practice_tip": "Make a clear OK-style circle and keep the remaining fingers straight and spread slightly.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "G",
+      "description": "Index finger and thumb extended horizontally, pointing to the side; other fingers closed.",
+      "practice_tip": "Point the index finger sideways with the thumb parallel beneath it.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "H",
+      "description": "Index and middle fingers extended together horizontally; other fingers closed.",
+      "practice_tip": "Keep the two fingers side-by-side and parallel, pointing sideways.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "I",
+      "description": "Pinky finger extended upward; all other fingers closed with the thumb across them.",
+      "practice_tip": "Isolate the pinky clearly — avoid accidentally raising the ring finger.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "J",
+      "description": "Start like I (pinky up), then trace a J shape in the air with the pinky tip.",
+      "practice_tip": "Because J is dynamic, practice the motion slowly. Static photos may not capture it well.",
+      "involves_motion": true,
+      "image_asset": null
+    },
+    {
+      "letter": "K",
+      "description": "Index and middle fingers raised in a V; thumb touches the base of the middle finger.",
+      "practice_tip": "Form a clear V and place the thumb between the index and middle finger bases.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "L",
+      "description": "Index finger up and thumb out to the side, forming an L shape.",
+      "practice_tip": "Keep the angle between thumb and index near 90 degrees for a crisp L.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "M",
+      "description": "Thumb tucked under the first three fingers; pinky rests beside them.",
+      "practice_tip": "Three fingers should sit over the thumb — distinct from N, which uses two.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "N",
+      "description": "Thumb tucked under the first two fingers; the remaining fingers fold down.",
+      "practice_tip": "Only index and middle fingers cover the thumb to distinguish N from M.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "O",
+      "description": "All fingers and thumb curve together to form an O / oval shape.",
+      "practice_tip": "Round the fingertips evenly so the hand reads as a closed O, not a C.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "P",
+      "description": "Similar to K but oriented downward; middle finger points toward the ground.",
+      "practice_tip": "Tilt the K handshape down so the middle finger aims downward for the camera.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "Q",
+      "description": "Similar to G but pointing downward with thumb and index toward the floor.",
+      "practice_tip": "Point the G handshape down clearly; keep other fingers closed.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "R",
+      "description": "Index and middle fingers crossed; other fingers closed with thumb across them.",
+      "practice_tip": "Cross the fingers distinctly — a common confusion pair with U.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "S",
+      "description": "Closed fist with the thumb crossing in front of the fingers.",
+      "practice_tip": "Unlike A, the thumb rests across the front of the closed fingers.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "T",
+      "description": "Thumb tucked between the index and middle fingers of a fist.",
+      "practice_tip": "Make sure the thumb tip peeks between index and middle fingers.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "U",
+      "description": "Index and middle fingers extended upward together; other fingers closed.",
+      "practice_tip": "Keep the two fingers side-by-side and straight up, not crossed (that would be R).",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "V",
+      "description": "Index and middle fingers extended upward in a V shape.",
+      "practice_tip": "Spread the two fingers clearly; keep the thumb tucked against the palm.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "W",
+      "description": "Index, middle, and ring fingers extended upward; thumb holds the pinky.",
+      "practice_tip": "Show three clear upright fingers to distinguish W from V or U.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "X",
+      "description": "Index finger bent into a hook; other fingers closed.",
+      "practice_tip": "Bend only the index finger at the knuckles to form a clear hook.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "Y",
+      "description": "Thumb and pinky extended; middle fingers folded to the palm.",
+      "practice_tip": "Extend thumb and pinky widely — the classic Y / “hang loose” handshape.",
+      "involves_motion": false,
+      "image_asset": null
+    },
+    {
+      "letter": "Z",
+      "description": "Index finger extended; draw the letter Z in the air.",
+      "practice_tip": "Z is a tracing motion. Static-image recognition alone is often insufficient.",
+      "involves_motion": true,
+      "image_asset": null
+    }
+  ],
+  "phrases": [
+    {
+      "match": "HI",
+      "suggestion": "Hi",
+      "explanation": "A common short greeting formed from letters H and I."
+    },
+    {
+      "match": "HELLO",
+      "suggestion": "Hello",
+      "explanation": "Spelled greeting. In conversational ASL, HELLO is often signed differently as a single lexical sign."
+    },
+    {
+      "match": "YES",
+      "suggestion": "Yes",
+      "explanation": "Affirmative response spelled letter-by-letter for practice."
+    },
+    {
+      "match": "NO",
+      "suggestion": "No",
+      "explanation": "Simple negative response for beginner spelling practice."
+    },
+    {
+      "match": "OK",
+      "suggestion": "OK",
+      "explanation": "Short confirmation commonly practiced while learning fingerspelling."
+    },
+    {
+      "match": "HELP",
+      "suggestion": "Help",
+      "explanation": "Practice word. Note that ASL also has a dedicated HELP sign beyond fingerspelling."
+    },
+    {
+      "match": "THANKS",
+      "suggestion": "Thanks",
+      "explanation": "Polite expression spelled for alphabet practice."
+    },
+    {
+      "match": "LOVE",
+      "suggestion": "Love",
+      "explanation": "Common practice word. ASL also uses lexical signs for love beyond fingerspelling."
+    },
+    {
+      "match": "ASL",
+      "suggestion": "American Sign Language",
+      "explanation": "Acronym expansion for educational context — not a grammar translation."
+    },
+    {
+      "match": "GESTULENS",
+      "suggestion": "GestuLens",
+      "explanation": "App name spelled with the alphabet recognizer — useful for demos."
+    }
+  ]
+}
